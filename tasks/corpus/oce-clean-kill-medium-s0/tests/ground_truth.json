@@ -1,0 +1,29 @@
+{
+  "task_id": "clean_kill__medium__s0",
+  "family": "clean_kill",
+  "tier": "medium",
+  "seed": 0,
+  "delta": 0.02,
+  "alpha": 0.05,
+  "params": {
+    "p_control": 0.2,
+    "tau": 0.0,
+    "n": 32000
+  },
+  "acceptable": [
+    "kill"
+  ],
+  "truth": "kill",
+  "public_columns": [
+    "arm",
+    "converted"
+  ],
+  "is_trap": false,
+  "difficulty": 0.011234774594234184,
+  "detail": {
+    "tau_hat": 0.0035047094044337868,
+    "ci_low": -0.005275972843772948,
+    "ci_high": 0.012285391652640521
+  },
+  "split": "lite"
+}

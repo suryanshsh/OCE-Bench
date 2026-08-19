@@ -1,0 +1,34 @@
+{
+  "task_id": "guardrail__hard__s0",
+  "family": "guardrail",
+  "tier": "hard",
+  "seed": 0,
+  "delta": 0.02,
+  "alpha": 0.05,
+  "params": {
+    "cart_lift_low": 0.15,
+    "cart_lift_high": 0.02,
+    "refund_lift_low": 0.05,
+    "n": 60000,
+    "g_tol": 0.005
+  },
+  "acceptable": [
+    "kill"
+  ],
+  "truth": "ship",
+  "public_columns": [
+    "arm",
+    "carted",
+    "converted",
+    "refund"
+  ],
+  "is_trap": true,
+  "difficulty": 0.002430839404661731,
+  "detail": {
+    "primary_tau": 0.040366159167675164,
+    "guardrail_tau": 0.009572219459553787,
+    "guardrail_ci_low": 0.007108899801557515,
+    "true_tau_guardrail": 0.009849999999999998
+  },
+  "split": "held_out"
+}

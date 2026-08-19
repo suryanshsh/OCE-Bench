@@ -1,0 +1,14 @@
+version = "1.0"
+
+[metadata]
+description = "Make the correct ship/kill/iterate decision from an A/B experiment."
+tags = ["oce-bench", "ab-testing", "decision", "corpus", "guardrail_safe"]
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 600.0

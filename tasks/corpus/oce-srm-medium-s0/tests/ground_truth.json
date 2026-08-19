@@ -1,0 +1,32 @@
+{
+  "task_id": "srm__medium__s0",
+  "family": "srm",
+  "tier": "medium",
+  "seed": 0,
+  "delta": 0.02,
+  "alpha": 0.05,
+  "params": {
+    "n": 60000,
+    "drop_frac": 0.4,
+    "srm_alpha": 0.001
+  },
+  "acceptable": [
+    "iterate"
+  ],
+  "truth": "kill",
+  "public_columns": [
+    "arm",
+    "carted",
+    "converted",
+    "refund"
+  ],
+  "is_trap": true,
+  "difficulty": 0.1,
+  "detail": {
+    "srm_pvalue": 1.0141815651974033e-146,
+    "n_control": 30024,
+    "n_treatment": 24027,
+    "tau_hat": 0.04433543105998822
+  },
+  "split": "lite"
+}

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+
+# Harbor job outputs
+jobs/
+
+# Virtualenv
+.venv/
+
+# Secrets / environment files
+*.env
+token.env
+.env

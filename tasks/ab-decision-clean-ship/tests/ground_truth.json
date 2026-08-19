@@ -1,0 +1,8 @@
+{
+  "p_control": 0.2,
+  "tau": 0.05,
+  "n": 60000,
+  "seed": 0,
+  "delta": 0.02,
+  "expected_decision": "ship"
+}

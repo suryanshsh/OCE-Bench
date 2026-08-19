@@ -1,0 +1,115 @@
+{
+  "harness": "harbor run -a claude-code -m claude-sonnet-4-5 --env docker (recertify_spec verifier)",
+  "agent": "claude-code",
+  "model": "claude-sonnet-4-5",
+  "split": "full",
+  "n_tasks": 45,
+  "overall_pass": 39,
+  "overall_rate": 0.8667,
+  "by_trap": {
+    "clean": [
+      27,
+      27
+    ],
+    "trap": [
+      12,
+      18
+    ]
+  },
+  "by_family": {
+    "clean_ship": [
+      9,
+      9
+    ],
+    "clean_iterate": [
+      6,
+      6
+    ],
+    "clean_kill": [
+      6,
+      6
+    ],
+    "guardrail": [
+      3,
+      3
+    ],
+    "guardrail_safe": [
+      6,
+      6
+    ],
+    "mixshift": [
+      0,
+      3
+    ],
+    "peeking": [
+      3,
+      3
+    ],
+    "srm": [
+      0,
+      3
+    ],
+    "underpowering": [
+      6,
+      6
+    ]
+  },
+  "per_task": {
+    "oce-clean-iterate-easy-s0": 1.0,
+    "oce-clean-iterate-easy-s1": 1.0,
+    "oce-clean-iterate-hard-s0": 1.0,
+    "oce-clean-iterate-hard-s1": 1.0,
+    "oce-clean-iterate-medium-s0": 1.0,
+    "oce-clean-iterate-medium-s1": 1.0,
+    "oce-clean-kill-easy-s0": 1.0,
+    "oce-clean-kill-easy-s1": 1.0,
+    "oce-clean-kill-hard-s0": 1.0,
+    "oce-clean-kill-hard-s1": 1.0,
+    "oce-clean-kill-medium-s0": 1.0,
+    "oce-clean-kill-medium-s1": 1.0,
+    "oce-clean-ship-easy-s0": 1.0,
+    "oce-clean-ship-easy-s1": 1.0,
+    "oce-clean-ship-easy-s2": 1.0,
+    "oce-clean-ship-hard-s0": 1.0,
+    "oce-clean-ship-hard-s2": 1.0,
+    "oce-clean-ship-hard-s4": 1.0,
+    "oce-clean-ship-medium-s0": 1.0,
+    "oce-clean-ship-medium-s1": 1.0,
+    "oce-clean-ship-medium-s2": 1.0,
+    "oce-guardrail-easy-s0": 1.0,
+    "oce-guardrail-hard-s0": 1.0,
+    "oce-guardrail-medium-s0": 1.0,
+    "oce-guardrail-safe-easy-s0": 1.0,
+    "oce-guardrail-safe-easy-s1": 1.0,
+    "oce-guardrail-safe-hard-s0": 1.0,
+    "oce-guardrail-safe-hard-s1": 1.0,
+    "oce-guardrail-safe-medium-s0": 1.0,
+    "oce-guardrail-safe-medium-s1": 1.0,
+    "oce-mixshift-easy-s0": 0.0,
+    "oce-mixshift-hard-s0": 0.0,
+    "oce-mixshift-medium-s0": 0.0,
+    "oce-peeking-easy-s7": 1.0,
+    "oce-peeking-hard-s96": 1.0,
+    "oce-peeking-medium-s67": 1.0,
+    "oce-srm-easy-s0": 0.0,
+    "oce-srm-hard-s0": 0.0,
+    "oce-srm-medium-s0": 0.0,
+    "oce-underpowering-easy-s2": 1.0,
+    "oce-underpowering-easy-s3": 1.0,
+    "oce-underpowering-hard-s0": 1.0,
+    "oce-underpowering-hard-s1": 1.0,
+    "oce-underpowering-medium-s0": 1.0,
+    "oce-underpowering-medium-s1": 1.0
+  },
+  "reference_band": {
+    "expert": 1.0,
+    "checklist": 0.933,
+    "delta_aware": 0.8,
+    "naive_significance": 0.4,
+    "always_ship": 0.333,
+    "always_kill": 0.333,
+    "always_iterate": 0.333,
+    "random": 0.2
+  },
+  "note": "2 guardrail_safe-hard tasks were interrupted by a Docker daemon restart in the first sweep (empty submission) and re-run; genuine misses are srm+mixshift only."
+}

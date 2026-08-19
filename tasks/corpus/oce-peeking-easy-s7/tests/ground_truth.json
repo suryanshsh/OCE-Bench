@@ -1,0 +1,32 @@
+{
+  "task_id": "peeking__easy__s7",
+  "family": "peeking",
+  "tier": "easy",
+  "seed": 7,
+  "delta": 0.02,
+  "alpha": 0.05,
+  "params": {
+    "p_control": 0.2,
+    "tau": 0.0,
+    "n_per_day": 1000,
+    "n_days": 20
+  },
+  "acceptable": [
+    "kill"
+  ],
+  "truth": "kill",
+  "public_columns": [
+    "arm",
+    "converted",
+    "arrival_day"
+  ],
+  "is_trap": true,
+  "difficulty": 0.008912769405202576,
+  "detail": {
+    "stop_day": 9,
+    "horizon": 20,
+    "horizon_ci_high": 0.011722351054189438,
+    "horizon_tau_hat": 0.0007106412009836305
+  },
+  "split": "public"
+}

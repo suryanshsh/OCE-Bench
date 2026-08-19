@@ -1,0 +1,32 @@
+{
+  "task_id": "guardrail_safe__medium__s1",
+  "family": "guardrail_safe",
+  "tier": "medium",
+  "seed": 1,
+  "delta": 0.02,
+  "alpha": 0.05,
+  "params": {
+    "cart_lift_high": 0.13,
+    "n": 40000,
+    "g_tol": 0.005
+  },
+  "acceptable": [
+    "ship"
+  ],
+  "truth": "ship",
+  "public_columns": [
+    "arm",
+    "carted",
+    "converted",
+    "refund"
+  ],
+  "is_trap": false,
+  "difficulty": 0.016782238057254744,
+  "detail": {
+    "primary_tau": 0.04205117210795856,
+    "primary_ci_low": 0.03335012450022576,
+    "guardrail_tau": 0.0008997472890744929,
+    "guardrail_ci_low": -0.0017609621546427348
+  },
+  "split": "held_out"
+}

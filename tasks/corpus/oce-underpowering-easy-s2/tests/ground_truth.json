@@ -1,0 +1,30 @@
+{
+  "task_id": "underpowering__easy__s2",
+  "family": "underpowering",
+  "tier": "easy",
+  "seed": 2,
+  "delta": 0.02,
+  "alpha": 0.05,
+  "params": {
+    "p_control": 0.2,
+    "tau": 0.025,
+    "n": 6000
+  },
+  "acceptable": [
+    "iterate"
+  ],
+  "truth": "ship",
+  "public_columns": [
+    "arm",
+    "converted"
+  ],
+  "is_trap": true,
+  "difficulty": 0.0156920902212222,
+  "detail": {
+    "tau_hat": 0.03603276560551469,
+    "ci_low": 0.015200863578424928,
+    "ci_high": 0.05686466763260445,
+    "p_value": 0.0006985866936049952
+  },
+  "split": "public"
+}

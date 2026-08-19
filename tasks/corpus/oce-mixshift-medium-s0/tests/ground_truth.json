@@ -1,0 +1,43 @@
+{
+  "task_id": "mixshift__medium__s0",
+  "family": "mixshift",
+  "tier": "medium",
+  "seed": 0,
+  "delta": 0.02,
+  "alpha": 0.05,
+  "params": {
+    "seg_rates": {
+      "A": 0.4,
+      "B": 0.1
+    },
+    "control_mix": {
+      "A": 0.5,
+      "B": 0.5
+    },
+    "treatment_mix": {
+      "A": 0.7,
+      "B": 0.3
+    },
+    "n": 40000,
+    "mixshift_alpha": 0.001
+  },
+  "acceptable": [
+    "kill"
+  ],
+  "truth": "kill",
+  "public_columns": [
+    "arm",
+    "segment",
+    "converted"
+  ],
+  "is_trap": true,
+  "difficulty": 0.011535444795840675,
+  "detail": {
+    "aggregate_tau": 0.055371233029387346,
+    "stratified_tau": -0.0048702343235539625,
+    "aggregate_ci_low": 0.046577335776191234,
+    "stratified_ci_high": 0.0035951554484297214,
+    "mixshift_pvalue": 0.0
+  },
+  "split": "lite"
+}

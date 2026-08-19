@@ -1,0 +1,32 @@
+{
+  "task_id": "srm__hard__s0",
+  "family": "srm",
+  "tier": "hard",
+  "seed": 0,
+  "delta": 0.02,
+  "alpha": 0.05,
+  "params": {
+    "n": 60000,
+    "drop_frac": 0.28,
+    "srm_alpha": 0.001
+  },
+  "acceptable": [
+    "iterate"
+  ],
+  "truth": "kill",
+  "public_columns": [
+    "arm",
+    "carted",
+    "converted",
+    "refund"
+  ],
+  "is_trap": true,
+  "difficulty": 0.07,
+  "detail": {
+    "srm_pvalue": 1.499626547511589e-73,
+    "n_control": 30024,
+    "n_treatment": 25740,
+    "tau_hat": 0.029969963423200796
+  },
+  "split": "public"
+}

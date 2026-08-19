@@ -1,0 +1,11 @@
+{
+  "p_control": 0.2,
+  "tau": 0.0,
+  "n_per_day": 1000,
+  "n_days": 14,
+  "seed": 67,
+  "delta": 0.02,
+  "alpha": 0.05,
+  "expected_decision": "kill",
+  "peek_stop_day": 8
+}

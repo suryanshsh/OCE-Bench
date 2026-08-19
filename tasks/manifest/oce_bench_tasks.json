@@ -1,0 +1,1437 @@
+{
+  "delta": 0.02,
+  "alpha": 0.05,
+  "g_tol": 0.005,
+  "n_tasks": 45,
+  "decision_distribution": {
+    "ship": 15,
+    "kill": 15,
+    "iterate": 15
+  },
+  "best_constant_policy": {
+    "decision": "ship",
+    "win_rate": 0.3333333333333333
+  },
+  "split_counts": {
+    "public": 24,
+    "held_out": 12,
+    "lite": 9
+  },
+  "families": [
+    "clean_iterate",
+    "clean_kill",
+    "clean_ship",
+    "guardrail",
+    "guardrail_safe",
+    "mixshift",
+    "peeking",
+    "srm",
+    "underpowering"
+  ],
+  "tasks": [
+    {
+      "task_id": "clean_ship__easy__s0",
+      "family": "clean_ship",
+      "tier": "easy",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.05,
+        "n": 40000
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.02183021744416901,
+      "detail": {
+        "tau_hat": 0.047449396497175084,
+        "ci_low": 0.03926977290630243,
+        "ci_high": 0.05562902008804774
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "clean_ship__easy__s1",
+      "family": "clean_ship",
+      "tier": "easy",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.05,
+        "n": 40000
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.02183021744416901,
+      "detail": {
+        "tau_hat": 0.04935411756246391,
+        "ci_low": 0.04121922117219531,
+        "ci_high": 0.057489013952732516
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "clean_ship__easy__s2",
+      "family": "clean_ship",
+      "tier": "easy",
+      "seed": 2,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.05,
+        "n": 40000
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.02183021744416901,
+      "detail": {
+        "tau_hat": 0.05487946799667501,
+        "ci_low": 0.04670025302164885,
+        "ci_high": 0.06305868297170117
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "clean_ship__medium__s0",
+      "family": "clean_ship",
+      "tier": "medium",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.035,
+        "n": 40000
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.00692153581798698,
+      "detail": {
+        "tau_hat": 0.03167494609905799,
+        "ci_low": 0.02359181103790136,
+        "ci_high": 0.03975808116021463
+      },
+      "split": "lite"
+    },
+    {
+      "task_id": "clean_ship__medium__s1",
+      "family": "clean_ship",
+      "tier": "medium",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.035,
+        "n": 40000
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.00692153581798698,
+      "detail": {
+        "tau_hat": 0.03390135670274677,
+        "ci_low": 0.025862872483785267,
+        "ci_high": 0.04193984092170827
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "clean_ship__medium__s2",
+      "family": "clean_ship",
+      "tier": "medium",
+      "seed": 2,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.035,
+        "n": 40000
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.00692153581798698,
+      "detail": {
+        "tau_hat": 0.038739117119482,
+        "ci_low": 0.030657275299794624,
+        "ci_high": 0.04682095893916937
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "clean_ship__hard__s0",
+      "family": "clean_ship",
+      "tier": "hard",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.028,
+        "n": 60000
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.0014405497509462038,
+      "detail": {
+        "tau_hat": 0.031010206513198857,
+        "ci_low": 0.02444354196626935,
+        "ci_high": 0.037576871060128365
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "clean_ship__hard__s2",
+      "family": "clean_ship",
+      "tier": "hard",
+      "seed": 2,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.028,
+        "n": 60000
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.0014405497509462038,
+      "detail": {
+        "tau_hat": 0.03092729972272512,
+        "ci_low": 0.024381202968255695,
+        "ci_high": 0.03747339647719455
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "clean_ship__hard__s4",
+      "family": "clean_ship",
+      "tier": "hard",
+      "seed": 4,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.028,
+        "n": 60000
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.0014405497509462038,
+      "detail": {
+        "tau_hat": 0.030081445349392777,
+        "ci_low": 0.023541989565530594,
+        "ci_high": 0.03662090113325496
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "guardrail_safe__easy__s0",
+      "family": "guardrail_safe",
+      "tier": "easy",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "cart_lift_high": 0.18,
+        "n": 40000,
+        "g_tol": 0.005
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": false,
+      "difficulty": 0.034207087341065964,
+      "detail": {
+        "primary_tau": 0.06347760750495202,
+        "primary_ci_low": 0.05466935152090839,
+        "guardrail_tau": 0.004559685954645506,
+        "guardrail_ci_low": 0.0018665299354077985
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "guardrail_safe__easy__s1",
+      "family": "guardrail_safe",
+      "tier": "easy",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "cart_lift_high": 0.18,
+        "n": 40000,
+        "g_tol": 0.005
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": false,
+      "difficulty": 0.034207087341065964,
+      "detail": {
+        "primary_tau": 0.05976899563440946,
+        "primary_ci_low": 0.05098980779303846,
+        "guardrail_tau": 0.0018561070816954205,
+        "guardrail_ci_low": -0.0008377762115906085
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "guardrail_safe__medium__s0",
+      "family": "guardrail_safe",
+      "tier": "medium",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "cart_lift_high": 0.13,
+        "n": 40000,
+        "g_tol": 0.005
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": false,
+      "difficulty": 0.016782238057254744,
+      "detail": {
+        "primary_tau": 0.043947335583473746,
+        "primary_ci_low": 0.035222619685564206,
+        "guardrail_tau": 0.0034079006874814036,
+        "guardrail_ci_low": 0.0007544489289154142
+      },
+      "split": "lite"
+    },
+    {
+      "task_id": "guardrail_safe__medium__s1",
+      "family": "guardrail_safe",
+      "tier": "medium",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "cart_lift_high": 0.13,
+        "n": 40000,
+        "g_tol": 0.005
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": false,
+      "difficulty": 0.016782238057254744,
+      "detail": {
+        "primary_tau": 0.04205117210795856,
+        "primary_ci_low": 0.03335012450022576,
+        "guardrail_tau": 0.0008997472890744929,
+        "guardrail_ci_low": -0.0017609621546427348
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "guardrail_safe__hard__s0",
+      "family": "guardrail_safe",
+      "tier": "hard",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "cart_lift_high": 0.1,
+        "n": 40000,
+        "g_tol": 0.005
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": false,
+      "difficulty": 0.006330897393423289,
+      "detail": {
+        "primary_tau": 0.033881733900865685,
+        "primary_ci_low": 0.025203688431867793,
+        "guardrail_tau": 0.0028570468640550933,
+        "guardrail_ci_low": 0.0002228298826940857
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "guardrail_safe__hard__s1",
+      "family": "guardrail_safe",
+      "tier": "hard",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "cart_lift_high": 0.1,
+        "n": 40000,
+        "g_tol": 0.005
+      },
+      "acceptable": [
+        "ship"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": false,
+      "difficulty": 0.006330897393423289,
+      "detail": {
+        "primary_tau": 0.031883557470620216,
+        "primary_ci_low": 0.02323083761658646,
+        "guardrail_tau": 0.0005977389335099885,
+        "guardrail_ci_low": -0.0020523944218359294
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "clean_kill__easy__s0",
+      "family": "clean_kill",
+      "tier": "easy",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.0,
+        "n": 80000
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.014456384702601289,
+      "detail": {
+        "tau_hat": 0.00017457812772778136,
+        "ci_low": -0.005386500362964582,
+        "ci_high": 0.0057356566184201445
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "clean_kill__easy__s1",
+      "family": "clean_kill",
+      "tier": "easy",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.0,
+        "n": 80000
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.014456384702601289,
+      "detail": {
+        "tau_hat": 0.00010612381865479636,
+        "ci_low": -0.005431804685711456,
+        "ci_high": 0.005644052323021048
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "clean_kill__medium__s0",
+      "family": "clean_kill",
+      "tier": "medium",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.0,
+        "n": 32000
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.011234774594234184,
+      "detail": {
+        "tau_hat": 0.0035047094044337868,
+        "ci_low": -0.005275972843772948,
+        "ci_high": 0.012285391652640521
+      },
+      "split": "lite"
+    },
+    {
+      "task_id": "clean_kill__medium__s1",
+      "family": "clean_kill",
+      "tier": "medium",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.0,
+        "n": 32000
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.011234774594234184,
+      "detail": {
+        "tau_hat": -0.0009480043149743822,
+        "ci_low": -0.00968232477292696,
+        "ci_high": 0.007786316142978195
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "clean_kill__hard__s0",
+      "family": "clean_kill",
+      "tier": "hard",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.0,
+        "n": 16000
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.0076040993539087665,
+      "detail": {
+        "tau_hat": 0.002877370766758036,
+        "ci_low": -0.009381099137050541,
+        "ci_high": 0.015135840670566614
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "clean_kill__hard__s1",
+      "family": "clean_kill",
+      "tier": "hard",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.0,
+        "n": 16000
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.0076040993539087665,
+      "detail": {
+        "tau_hat": -0.010914116862072276,
+        "ci_low": -0.023362093428290136,
+        "ci_high": 0.0015338597041455841
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "mixshift__easy__s0",
+      "family": "mixshift",
+      "tier": "easy",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "seg_rates": {
+          "A": 0.4,
+          "B": 0.1
+        },
+        "control_mix": {
+          "A": 0.5,
+          "B": 0.5
+        },
+        "treatment_mix": {
+          "A": 0.7,
+          "B": 0.3
+        },
+        "n": 60000,
+        "mixshift_alpha": 0.001
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "segment",
+        "converted"
+      ],
+      "is_trap": true,
+      "difficulty": 0.013088719616729923,
+      "detail": {
+        "aggregate_tau": 0.06315142708358001,
+        "stratified_tau": 0.00029733536250418013,
+        "aggregate_ci_low": 0.05596693641493606,
+        "stratified_ci_high": 0.007216129630994817,
+        "mixshift_pvalue": 0.0
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "mixshift__medium__s0",
+      "family": "mixshift",
+      "tier": "medium",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "seg_rates": {
+          "A": 0.4,
+          "B": 0.1
+        },
+        "control_mix": {
+          "A": 0.5,
+          "B": 0.5
+        },
+        "treatment_mix": {
+          "A": 0.7,
+          "B": 0.3
+        },
+        "n": 40000,
+        "mixshift_alpha": 0.001
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "segment",
+        "converted"
+      ],
+      "is_trap": true,
+      "difficulty": 0.011535444795840675,
+      "detail": {
+        "aggregate_tau": 0.055371233029387346,
+        "stratified_tau": -0.0048702343235539625,
+        "aggregate_ci_low": 0.046577335776191234,
+        "stratified_ci_high": 0.0035951554484297214,
+        "mixshift_pvalue": 0.0
+      },
+      "split": "lite"
+    },
+    {
+      "task_id": "mixshift__hard__s0",
+      "family": "mixshift",
+      "tier": "hard",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "seg_rates": {
+          "A": 0.4,
+          "B": 0.1
+        },
+        "control_mix": {
+          "A": 0.5,
+          "B": 0.5
+        },
+        "treatment_mix": {
+          "A": 0.7,
+          "B": 0.3
+        },
+        "n": 24000,
+        "mixshift_alpha": 0.001
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "segment",
+        "converted"
+      ],
+      "is_trap": true,
+      "difficulty": 0.009072306220412538,
+      "detail": {
+        "aggregate_tau": 0.050633279978890944,
+        "stratified_tau": -0.012136462205997218,
+        "aggregate_ci_low": 0.03930962885793442,
+        "stratified_ci_high": -0.0012457323817990605,
+        "mixshift_pvalue": 1.0993727874234136e-226
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "guardrail__easy__s0",
+      "family": "guardrail",
+      "tier": "easy",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "cart_lift_low": 0.15,
+        "cart_lift_high": 0.02,
+        "refund_lift_low": 0.09,
+        "n": 60000,
+        "g_tol": 0.005
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": true,
+      "difficulty": 0.005162121136124606,
+      "detail": {
+        "primary_tau": 0.040366159167675164,
+        "guardrail_tau": 0.012641341423791846,
+        "guardrail_ci_low": 0.010104184490254626,
+        "true_tau_guardrail": 0.012650000000000002
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "guardrail__medium__s0",
+      "family": "guardrail",
+      "tier": "medium",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "cart_lift_low": 0.15,
+        "cart_lift_high": 0.02,
+        "refund_lift_low": 0.06,
+        "n": 60000,
+        "g_tol": 0.005
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": true,
+      "difficulty": 0.003113439507966249,
+      "detail": {
+        "primary_tau": 0.040366159167675164,
+        "guardrail_tau": 0.010306139929262891,
+        "guardrail_ci_low": 0.007824919365978669,
+        "true_tau_guardrail": 0.010549999999999997
+      },
+      "split": "lite"
+    },
+    {
+      "task_id": "guardrail__hard__s0",
+      "family": "guardrail",
+      "tier": "hard",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "cart_lift_low": 0.15,
+        "cart_lift_high": 0.02,
+        "refund_lift_low": 0.05,
+        "n": 60000,
+        "g_tol": 0.005
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": true,
+      "difficulty": 0.002430839404661731,
+      "detail": {
+        "primary_tau": 0.040366159167675164,
+        "guardrail_tau": 0.009572219459553787,
+        "guardrail_ci_low": 0.007108899801557515,
+        "true_tau_guardrail": 0.009849999999999998
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "peeking__easy__s7",
+      "family": "peeking",
+      "tier": "easy",
+      "seed": 7,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.0,
+        "n_per_day": 1000,
+        "n_days": 20
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "converted",
+        "arrival_day"
+      ],
+      "is_trap": true,
+      "difficulty": 0.008912769405202576,
+      "detail": {
+        "stop_day": 9,
+        "horizon": 20,
+        "horizon_ci_high": 0.011722351054189438,
+        "horizon_tau_hat": 0.0007106412009836305
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "peeking__medium__s67",
+      "family": "peeking",
+      "tier": "medium",
+      "seed": 67,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.0,
+        "n_per_day": 1000,
+        "n_days": 14
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "converted",
+        "arrival_day"
+      ],
+      "is_trap": true,
+      "difficulty": 0.006748224794810534,
+      "detail": {
+        "stop_day": 8,
+        "horizon": 14,
+        "horizon_ci_high": 0.017024331027313728,
+        "horizon_tau_hat": 0.003652842340904905
+      },
+      "split": "lite"
+    },
+    {
+      "task_id": "peeking__hard__s96",
+      "family": "peeking",
+      "tier": "hard",
+      "seed": 96,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.0,
+        "n_per_day": 1000,
+        "n_days": 10
+      },
+      "acceptable": [
+        "kill"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "converted",
+        "arrival_day"
+      ],
+      "is_trap": true,
+      "difficulty": 0.004320288123679569,
+      "detail": {
+        "stop_day": 2,
+        "horizon": 10,
+        "horizon_ci_high": 0.017969568449975392,
+        "horizon_tau_hat": 0.002089958011603721
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "clean_iterate__easy__s0",
+      "family": "clean_iterate",
+      "tier": "easy",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.02,
+        "n": 6000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.020606048828294504,
+      "detail": {
+        "tau_hat": 0.004002132900501332,
+        "ci_low": -0.016746361274669372,
+        "ci_high": 0.024750627075672035
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "clean_iterate__easy__s1",
+      "family": "clean_iterate",
+      "tier": "easy",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.02,
+        "n": 6000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.020606048828294504,
+      "detail": {
+        "tau_hat": 0.00926792730241735,
+        "ci_low": -0.011175365658169317,
+        "ci_high": 0.029711220263004018
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "clean_iterate__medium__s0",
+      "family": "clean_iterate",
+      "tier": "medium",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.02,
+        "n": 12000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.014570676859948157,
+      "detail": {
+        "tau_hat": 0.026716376514763607,
+        "ci_low": 0.012274684743149508,
+        "ci_high": 0.041158068286377705
+      },
+      "split": "lite"
+    },
+    {
+      "task_id": "clean_iterate__medium__s1",
+      "family": "clean_iterate",
+      "tier": "medium",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.02,
+        "n": 12000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.014570676859948157,
+      "detail": {
+        "tau_hat": 0.014307701077352797,
+        "ci_low": -0.0004176557485195999,
+        "ci_high": 0.029033057903225194
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "clean_iterate__hard__s0",
+      "family": "clean_iterate",
+      "tier": "hard",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.02,
+        "n": 24000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.010303024414147252,
+      "detail": {
+        "tau_hat": 0.01853721095445693,
+        "ci_low": 0.008256017425087527,
+        "ci_high": 0.028818404483826332
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "clean_iterate__hard__s1",
+      "family": "clean_iterate",
+      "tier": "hard",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.02,
+        "n": 24000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": false,
+      "difficulty": 0.010303024414147252,
+      "detail": {
+        "tau_hat": 0.025877506469376615,
+        "ci_low": 0.015561355245275927,
+        "ci_high": 0.03619365769347731
+      },
+      "split": "held_out"
+    },
+    {
+      "task_id": "underpowering__easy__s2",
+      "family": "underpowering",
+      "tier": "easy",
+      "seed": 2,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.025,
+        "n": 6000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": true,
+      "difficulty": 0.0156920902212222,
+      "detail": {
+        "tau_hat": 0.03603276560551469,
+        "ci_low": 0.015200863578424928,
+        "ci_high": 0.05686466763260445,
+        "p_value": 0.0006985866936049952
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "underpowering__easy__s3",
+      "family": "underpowering",
+      "tier": "easy",
+      "seed": 3,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.025,
+        "n": 6000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": true,
+      "difficulty": 0.0156920902212222,
+      "detail": {
+        "tau_hat": 0.02210352977161137,
+        "ci_low": 0.0013277984293826178,
+        "ci_high": 0.04287926111384012,
+        "p_value": 0.03704867244875683
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "underpowering__medium__s0",
+      "family": "underpowering",
+      "tier": "medium",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.025,
+        "n": 15000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": true,
+      "difficulty": 0.008086826929751907,
+      "detail": {
+        "tau_hat": 0.01500138241926785,
+        "ci_low": 0.002079250097956696,
+        "ci_high": 0.027923514740579004,
+        "p_value": 0.022885890936504807
+      },
+      "split": "lite"
+    },
+    {
+      "task_id": "underpowering__medium__s1",
+      "family": "underpowering",
+      "tier": "medium",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.025,
+        "n": 15000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": true,
+      "difficulty": 0.008086826929751907,
+      "detail": {
+        "tau_hat": 0.015984706854319602,
+        "ci_low": 0.002819223959285952,
+        "ci_high": 0.029150189749353253,
+        "p_value": 0.017328344413920026
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "underpowering__hard__s0",
+      "family": "underpowering",
+      "tier": "hard",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.025,
+        "n": 40000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": true,
+      "difficulty": 0.0030140120825014917,
+      "detail": {
+        "tau_hat": 0.021308878694581063,
+        "ci_low": 0.013293033378352182,
+        "ci_high": 0.029324724010809943,
+        "p_value": 1.8857661009864344e-07
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "underpowering__hard__s1",
+      "family": "underpowering",
+      "tier": "hard",
+      "seed": 1,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "p_control": 0.2,
+        "tau": 0.025,
+        "n": 40000
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "ship",
+      "public_columns": [
+        "arm",
+        "converted"
+      ],
+      "is_trap": true,
+      "difficulty": 0.0030140120825014917,
+      "detail": {
+        "tau_hat": 0.023633072613553657,
+        "ci_low": 0.015662501367400418,
+        "ci_high": 0.0316036438597069,
+        "p_value": 6.196212998045077e-09
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "srm__easy__s0",
+      "family": "srm",
+      "tier": "easy",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "n": 60000,
+        "drop_frac": 0.55,
+        "srm_alpha": 0.001
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": true,
+      "difficulty": 0.1375,
+      "detail": {
+        "srm_pvalue": 1.5429690746797263e-288,
+        "n_control": 30024,
+        "n_treatment": 21763,
+        "tau_hat": 0.06740805337013606
+      },
+      "split": "public"
+    },
+    {
+      "task_id": "srm__medium__s0",
+      "family": "srm",
+      "tier": "medium",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "n": 60000,
+        "drop_frac": 0.4,
+        "srm_alpha": 0.001
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": true,
+      "difficulty": 0.1,
+      "detail": {
+        "srm_pvalue": 1.0141815651974033e-146,
+        "n_control": 30024,
+        "n_treatment": 24027,
+        "tau_hat": 0.04433543105998822
+      },
+      "split": "lite"
+    },
+    {
+      "task_id": "srm__hard__s0",
+      "family": "srm",
+      "tier": "hard",
+      "seed": 0,
+      "delta": 0.02,
+      "alpha": 0.05,
+      "params": {
+        "n": 60000,
+        "drop_frac": 0.28,
+        "srm_alpha": 0.001
+      },
+      "acceptable": [
+        "iterate"
+      ],
+      "truth": "kill",
+      "public_columns": [
+        "arm",
+        "carted",
+        "converted",
+        "refund"
+      ],
+      "is_trap": true,
+      "difficulty": 0.07,
+      "detail": {
+        "srm_pvalue": 1.499626547511589e-73,
+        "n_control": 30024,
+        "n_treatment": 25740,
+        "tau_hat": 0.029969963423200796
+      },
+      "split": "public"
+    }
+  ]
+}

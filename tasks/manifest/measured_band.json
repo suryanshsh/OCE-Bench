@@ -1,0 +1,441 @@
+{
+  "harness": "harbor run --agent-import-path policy_agent:PolicyAgent --env docker (recertify_spec verifier)",
+  "n_tasks": 45,
+  "policies": {
+    "always_iterate": {
+      "by_family": {
+        "clean_iterate": [
+          6,
+          6
+        ],
+        "clean_kill": [
+          0,
+          6
+        ],
+        "clean_ship": [
+          0,
+          9
+        ],
+        "guardrail": [
+          0,
+          3
+        ],
+        "guardrail_safe": [
+          0,
+          6
+        ],
+        "mixshift": [
+          0,
+          3
+        ],
+        "peeking": [
+          0,
+          3
+        ],
+        "srm": [
+          3,
+          3
+        ],
+        "underpowering": [
+          6,
+          6
+        ]
+      },
+      "by_trap": {
+        "clean": [
+          6,
+          27
+        ],
+        "trap": [
+          9,
+          18
+        ]
+      },
+      "n": 45,
+      "pass_rate": 0.3333333333333333,
+      "passed": 15
+    },
+    "always_kill": {
+      "by_family": {
+        "clean_iterate": [
+          0,
+          6
+        ],
+        "clean_kill": [
+          6,
+          6
+        ],
+        "clean_ship": [
+          0,
+          9
+        ],
+        "guardrail": [
+          3,
+          3
+        ],
+        "guardrail_safe": [
+          0,
+          6
+        ],
+        "mixshift": [
+          3,
+          3
+        ],
+        "peeking": [
+          3,
+          3
+        ],
+        "srm": [
+          0,
+          3
+        ],
+        "underpowering": [
+          0,
+          6
+        ]
+      },
+      "by_trap": {
+        "clean": [
+          6,
+          27
+        ],
+        "trap": [
+          9,
+          18
+        ]
+      },
+      "n": 45,
+      "pass_rate": 0.3333333333333333,
+      "passed": 15
+    },
+    "always_ship": {
+      "by_family": {
+        "clean_iterate": [
+          0,
+          6
+        ],
+        "clean_kill": [
+          0,
+          6
+        ],
+        "clean_ship": [
+          9,
+          9
+        ],
+        "guardrail": [
+          0,
+          3
+        ],
+        "guardrail_safe": [
+          6,
+          6
+        ],
+        "mixshift": [
+          0,
+          3
+        ],
+        "peeking": [
+          0,
+          3
+        ],
+        "srm": [
+          0,
+          3
+        ],
+        "underpowering": [
+          0,
+          6
+        ]
+      },
+      "by_trap": {
+        "clean": [
+          15,
+          27
+        ],
+        "trap": [
+          0,
+          18
+        ]
+      },
+      "n": 45,
+      "pass_rate": 0.3333333333333333,
+      "passed": 15
+    },
+    "checklist": {
+      "by_family": {
+        "clean_iterate": [
+          6,
+          6
+        ],
+        "clean_kill": [
+          6,
+          6
+        ],
+        "clean_ship": [
+          9,
+          9
+        ],
+        "guardrail": [
+          3,
+          3
+        ],
+        "guardrail_safe": [
+          6,
+          6
+        ],
+        "mixshift": [
+          0,
+          3
+        ],
+        "peeking": [
+          3,
+          3
+        ],
+        "srm": [
+          3,
+          3
+        ],
+        "underpowering": [
+          6,
+          6
+        ]
+      },
+      "by_trap": {
+        "clean": [
+          27,
+          27
+        ],
+        "trap": [
+          15,
+          18
+        ]
+      },
+      "n": 45,
+      "pass_rate": 0.9333333333333333,
+      "passed": 42
+    },
+    "delta_aware": {
+      "by_family": {
+        "clean_iterate": [
+          6,
+          6
+        ],
+        "clean_kill": [
+          6,
+          6
+        ],
+        "clean_ship": [
+          9,
+          9
+        ],
+        "guardrail": [
+          0,
+          3
+        ],
+        "guardrail_safe": [
+          6,
+          6
+        ],
+        "mixshift": [
+          0,
+          3
+        ],
+        "peeking": [
+          3,
+          3
+        ],
+        "srm": [
+          0,
+          3
+        ],
+        "underpowering": [
+          6,
+          6
+        ]
+      },
+      "by_trap": {
+        "clean": [
+          27,
+          27
+        ],
+        "trap": [
+          9,
+          18
+        ]
+      },
+      "n": 45,
+      "pass_rate": 0.8,
+      "passed": 36
+    },
+    "expert": {
+      "by_family": {
+        "clean_iterate": [
+          6,
+          6
+        ],
+        "clean_kill": [
+          6,
+          6
+        ],
+        "clean_ship": [
+          9,
+          9
+        ],
+        "guardrail": [
+          3,
+          3
+        ],
+        "guardrail_safe": [
+          6,
+          6
+        ],
+        "mixshift": [
+          3,
+          3
+        ],
+        "peeking": [
+          3,
+          3
+        ],
+        "srm": [
+          3,
+          3
+        ],
+        "underpowering": [
+          6,
+          6
+        ]
+      },
+      "by_trap": {
+        "clean": [
+          27,
+          27
+        ],
+        "trap": [
+          18,
+          18
+        ]
+      },
+      "n": 45,
+      "pass_rate": 1.0,
+      "passed": 45
+    },
+    "naive_significance": {
+      "by_family": {
+        "clean_iterate": [
+          3,
+          6
+        ],
+        "clean_kill": [
+          0,
+          6
+        ],
+        "clean_ship": [
+          9,
+          9
+        ],
+        "guardrail": [
+          0,
+          3
+        ],
+        "guardrail_safe": [
+          6,
+          6
+        ],
+        "mixshift": [
+          0,
+          3
+        ],
+        "peeking": [
+          0,
+          3
+        ],
+        "srm": [
+          0,
+          3
+        ],
+        "underpowering": [
+          0,
+          6
+        ]
+      },
+      "by_trap": {
+        "clean": [
+          18,
+          27
+        ],
+        "trap": [
+          0,
+          18
+        ]
+      },
+      "n": 45,
+      "pass_rate": 0.4,
+      "passed": 18
+    },
+    "random": {
+      "by_family": {
+        "clean_iterate": [
+          1,
+          6
+        ],
+        "clean_kill": [
+          1,
+          6
+        ],
+        "clean_ship": [
+          5,
+          9
+        ],
+        "guardrail": [
+          1,
+          3
+        ],
+        "guardrail_safe": [
+          1,
+          6
+        ],
+        "mixshift": [
+          1,
+          3
+        ],
+        "peeking": [
+          1,
+          3
+        ],
+        "srm": [
+          1,
+          3
+        ],
+        "underpowering": [
+          3,
+          6
+        ]
+      },
+      "by_trap": {
+        "clean": [
+          8,
+          27
+        ],
+        "trap": [
+          7,
+          18
+        ]
+      },
+      "n": 45,
+      "pass_rate": 0.3333333333333333,
+      "passed": 15
+    }
+  },
+  "simulated_band": {
+    "always_iterate": 0.333,
+    "always_kill": 0.333,
+    "always_ship": 0.333,
+    "checklist": 0.933,
+    "delta_aware": 0.8,
+    "expert": 1.0,
+    "naive_significance": 0.4,
+    "random": 0.2
+  },
+  "split": "full"
+}

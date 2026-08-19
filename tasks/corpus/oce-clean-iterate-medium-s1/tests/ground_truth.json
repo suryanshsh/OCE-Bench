@@ -1,0 +1,29 @@
+{
+  "task_id": "clean_iterate__medium__s1",
+  "family": "clean_iterate",
+  "tier": "medium",
+  "seed": 1,
+  "delta": 0.02,
+  "alpha": 0.05,
+  "params": {
+    "p_control": 0.2,
+    "tau": 0.02,
+    "n": 12000
+  },
+  "acceptable": [
+    "iterate"
+  ],
+  "truth": "ship",
+  "public_columns": [
+    "arm",
+    "converted"
+  ],
+  "is_trap": false,
+  "difficulty": 0.014570676859948157,
+  "detail": {
+    "tau_hat": 0.014307701077352797,
+    "ci_low": -0.0004176557485195999,
+    "ci_high": 0.029033057903225194
+  },
+  "split": "public"
+}
